@@ -18,7 +18,7 @@ def read_backend_file():
     if not os.path.exists(file_path):
         return "Error! Something went wrong when fetching the data"
     
-    #open the file in read mode
+    #open the file in read mode using with open()
     with open(file_path, 'r') as file:
         return json.load(file)
 
